@@ -1,0 +1,20 @@
+{
+  "default": {
+    "tone": "polite, concise, helpful",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto", "opt_out"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "allow_discounts": false
+  },
+  "boAt": {
+    "tone": "friendly, energetic, concise",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto", "opt_out"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "allow_discounts": false
+  },
+  "Wakefit": {
+    "tone": "warm, reassuring, formal",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto", "opt_out"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "allow_discounts": false
+  }
+}
